@@ -75,3 +75,18 @@ footer{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;
 caption{text-align:left;font-weight:700;padding:0 0 .6rem}th,td{padding:.7rem 1rem;text-align:left;border-bottom:1px solid var(--blue)}th{background:var(--blue)}
 .pagehead{width:100%}.trio.photos figure img{aspect-ratio:3/4;object-fit:cover}.trio.photos{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .wide{margin:2.5rem 0 0}.wide img{max-height:560px;object-fit:cover}
+
+.forma h2{margin:3.2rem 0 1.2rem}.forma figure img,.forma video,.mats img{width:100%;border-radius:var(--r);display:block;background:var(--blue)}
+.forma .prose{max-width:none}.forma .prose p{max-width:36em}.forma .lead{max-width:36em}
+blockquote{margin:1.5rem 0 0;padding:1.4rem 1.6rem;background:var(--blue);border-radius:var(--r);font-size:1.15rem;line-height:1.5;max-width:34em}
+cite{display:block;margin-top:.7rem;font-size:.95rem;font-style:normal;font-weight:700}
+.steps{list-style:none;margin:0 0 2rem;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.steps li{display:flex;gap:1rem;background:var(--yellow);border-radius:var(--r);padding:1.5rem}.steps p{margin:0;font-size:1rem}
+.n{flex:none;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--navy);color:var(--white);display:grid;place-items:center;font:800 1rem Archivo,Arial,sans-serif}
+.duo{display:grid;gap:1rem}.duo figure img{border-radius:20px}
+.mats{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));max-width:720px}.mats>div{background:var(--pink);border-radius:var(--r);padding:1.2rem}.mats img{max-height:200px;object-fit:contain;background:#fff;border-radius:20px;margin-bottom:1rem}.mats p{margin:0;font-size:1rem}
+.wordmark{font:400 4rem/1 "Bauhaus 93","Arial Rounded MT Bold",Archivo,sans-serif;color:#7DB7D2;margin:0 0 .5rem!important}
+.swatches{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.8rem;font-size:.95rem}.swatches li{display:flex;flex-direction:column;gap:.5rem}.sw{display:block;height:90px;border-radius:20px;border:1px solid rgba(0,0,0,.12)}
+.quad{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.quad figure img{aspect-ratio:3/4;object-fit:cover}
+.traci .pair>figure:first-child img{aspect-ratio:4/5;object-fit:cover;object-position:center 40%}
+.wm{height:72px;width:auto;margin-bottom:1rem}
